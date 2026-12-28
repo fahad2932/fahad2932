@@ -3,6 +3,16 @@
 AI engineer. I build LLM agents for banks' anti-money laundering teams, and the evaluation and
 serving around them: LangGraph, MCP, open-source models on Kubernetes with vLLM.
 
+### Open source
+
+| Project | Merged | What I fixed |
+| :-- | :-- | :-- |
+| <img src="https://github.com/langchain-ai.png?size=40" width="20" align="top"> **[LangChain deepagents](https://github.com/langchain-ai/deepagents)** | [#7938](https://github.com/langchain-ai/deepagents/pull/7938) | The coding agent had no project context on Windows, because its detection script used Bash syntax that cmd.exe cannot run |
+| <img src="https://github.com/PostHog.png?size=40" width="20" align="top"> **[PostHog Python SDK](https://github.com/PostHog/posthog-python)** | [#1266](https://github.com/PostHog/posthog-python/pull/1266) | OpenTelemetry spans copied for PostHog context lost their dropped attribute, event and link counts |
+| <img src="https://github.com/PostHog.png?size=40" width="20" align="top"> **[PostHog Python SDK](https://github.com/PostHog/posthog-python)** | [#1300](https://github.com/PostHog/posthog-python/pull/1300) | Spans redacted for privacy mode and MCP credentials reported those counts as 0 |
+
+[All my merged pull requests](https://github.com/search?q=author%3Afahad2932+is%3Apr+is%3Amerged+-user%3Afahad2932&type=pullrequests)
+
 ### Projects
 
 **[aml-case-agent](https://github.com/fahad2932/aml-case-agent)**: an agent that investigates
